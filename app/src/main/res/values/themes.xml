@@ -1,0 +1,34 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- 1. Main Application Theme -->
+    <style name="Theme.EFarMar" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary brand color (uses your logo's green) -->
+        <item name="colorPrimary">@color/logo_green</item>
+        <item name="colorPrimaryVariant">@color/logo_green_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <!-- Secondary brand color -->
+        <item name="colorSecondary">@color/logo_green</item>
+        <item name="colorSecondaryVariant">@color/logo_green_dark</item>
+        <item name="colorOnSecondary">@color/black</item>
+
+        <!-- Status bar color -->
+        <item name="android:statusBarColor" tools:targetApi="l">?attr/colorPrimaryVariant</item>
+    </style>
+
+    <!-- 2. Splash Screen Theme -->
+    <style name="Theme.EFarMar.Splash" parent="Theme.SplashScreen">
+        <!-- This sets the background of the splash screen to white -->
+        <item name="windowSplashScreenBackground">@color/white</item>
+        <!-- This sets the icon to be your app_logo -->
+        <item name="windowSplashScreenAnimatedIcon">@drawable/app_logo</item>
+        <!-- After the splash screen, the app will use your main theme -->
+        <item name="postSplashScreenTheme">@style/Theme.EFarMar</item>
+    </style>
+
+    <!-- 3. Custom SearchView Style -->
+    <style name="App.SearchView" parent="Widget.AppCompat.SearchView">
+        <item name="searchIcon">@drawable/ic_search</item>
+    </style>
+
+</resources>
