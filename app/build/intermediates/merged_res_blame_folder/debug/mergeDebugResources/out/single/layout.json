@@ -1,0 +1,106 @@
+[
+    {
+        "merged": "com.efarmar.myapplication.app-mergeDebugResources-66:/layout/activity_create_post.xml",
+        "source": "com.efarmar.myapplication.app-main-69:/layout/activity_create_post.xml"
+    },
+    {
+        "merged": "com.efarmar.myapplication.app-mergeDebugResources-66:/layout/activity_registration.xml",
+        "source": "com.efarmar.myapplication.app-main-69:/layout/activity_registration.xml"
+    },
+    {
+        "merged": "com.efarmar.myapplication.app-mergeDebugResources-66:/layout/item_product.xml",
+        "source": "com.efarmar.myapplication.app-main-69:/layout/item_product.xml"
+    },
+    {
+        "merged": "com.efarmar.myapplication.app-mergeDebugResources-66:/layout/item_conversation.xml",
+        "source": "com.efarmar.myapplication.app-main-69:/layout/item_conversation.xml"
+    },
+    {
+        "merged": "com.efarmar.myapplication.app-mergeDebugResources-66:/layout/fragment_cart.xml",
+        "source": "com.efarmar.myapplication.app-main-69:/layout/fragment_cart.xml"
+    },
+    {
+        "merged": "com.efarmar.myapplication.app-mergeDebugResources-66:/layout/activity_my_products.xml",
+        "source": "com.efarmar.myapplication.app-main-69:/layout/activity_my_products.xml"
+    },
+    {
+        "merged": "com.efarmar.myapplication.app-mergeDebugResources-66:/layout/fragment_home.xml",
+        "source": "com.efarmar.myapplication.app-main-69:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.efarmar.myapplication.app-mergeDebugResources-66:/layout/fragment_messages.xml",
+        "source": "com.efarmar.myapplication.app-main-69:/layout/fragment_messages.xml"
+    },
+    {
+        "merged": "com.efarmar.myapplication.app-mergeDebugResources-66:/layout/item_bestseller.xml",
+        "source": "com.efarmar.myapplication.app-main-69:/layout/item_bestseller.xml"
+    },
+    {
+        "merged": "com.efarmar.myapplication.app-mergeDebugResources-66:/layout/fragment_post.xml",
+        "source": "com.efarmar.myapplication.app-main-69:/layout/fragment_post.xml"
+    },
+    {
+        "merged": "com.efarmar.myapplication.app-mergeDebugResources-66:/layout/item_cart.xml",
+        "source": "com.efarmar.myapplication.app-main-69:/layout/item_cart.xml"
+    },
+    {
+        "merged": "com.efarmar.myapplication.app-mergeDebugResources-66:/layout/nav_header.xml",
+        "source": "com.efarmar.myapplication.app-main-69:/layout/nav_header.xml"
+    },
+    {
+        "merged": "com.efarmar.myapplication.app-mergeDebugResources-66:/layout/item_my_product.xml",
+        "source": "com.efarmar.myapplication.app-main-69:/layout/item_my_product.xml"
+    },
+    {
+        "merged": "com.efarmar.myapplication.app-mergeDebugResources-66:/layout/item_message.xml",
+        "source": "com.efarmar.myapplication.app-main-69:/layout/item_message.xml"
+    },
+    {
+        "merged": "com.efarmar.myapplication.app-mergeDebugResources-66:/layout/activity_login.xml",
+        "source": "com.efarmar.myapplication.app-main-69:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.efarmar.myapplication.app-mergeDebugResources-66:/layout/item_message_sent.xml",
+        "source": "com.efarmar.myapplication.app-main-69:/layout/item_message_sent.xml"
+    },
+    {
+        "merged": "com.efarmar.myapplication.app-mergeDebugResources-66:/layout/activity_edit_profile.xml",
+        "source": "com.efarmar.myapplication.app-main-69:/layout/activity_edit_profile.xml"
+    },
+    {
+        "merged": "com.efarmar.myapplication.app-mergeDebugResources-66:/layout/item_post.xml",
+        "source": "com.efarmar.myapplication.app-main-69:/layout/item_post.xml"
+    },
+    {
+        "merged": "com.efarmar.myapplication.app-mergeDebugResources-66:/layout/activity_splash.xml",
+        "source": "com.efarmar.myapplication.app-main-69:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.efarmar.myapplication.app-mergeDebugResources-66:/layout/activity_main.xml",
+        "source": "com.efarmar.myapplication.app-main-69:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.efarmar.myapplication.app-mergeDebugResources-66:/layout/dialog_forgot_password.xml",
+        "source": "com.efarmar.myapplication.app-main-69:/layout/dialog_forgot_password.xml"
+    },
+    {
+        "merged": "com.efarmar.myapplication.app-mergeDebugResources-66:/layout/fragment_profile.xml",
+        "source": "com.efarmar.myapplication.app-main-69:/layout/fragment_profile.xml"
+    },
+    {
+        "merged": "com.efarmar.myapplication.app-mergeDebugResources-66:/layout/activity_product_detail.xml",
+        "source": "com.efarmar.myapplication.app-main-69:/layout/activity_product_detail.xml"
+    },
+    {
+        "merged": "com.efarmar.myapplication.app-mergeDebugResources-66:/layout/activity_chat.xml",
+        "source": "com.efarmar.myapplication.app-main-69:/layout/activity_chat.xml"
+    },
+    {
+        "merged": "com.efarmar.myapplication.app-mergeDebugResources-66:/layout/item_message_received.xml",
+        "source": "com.efarmar.myapplication.app-main-69:/layout/item_message_received.xml"
+    },
+    {
+        "merged": "com.efarmar.myapplication.app-mergeDebugResources-66:/layout/centered_toolbar_title.xml",
+        "source": "com.efarmar.myapplication.app-main-69:/layout/centered_toolbar_title.xml"
+    }
+]

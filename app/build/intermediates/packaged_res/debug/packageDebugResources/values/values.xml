@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <color name="black">#000000</color>
+    <color name="gray_200">#EEEEEE</color>
+    <color name="gray_600">#757575</color>
+    <color name="gray_800">#424242</color>
+    <color name="green_200">#C8E6C9</color>
+    <color name="green_500">#4CAF50</color>
+    <color name="green_700">#388E3C</color>
+    <color name="logo_green">#4CAF50</color>
+    <color name="logo_green_dark">#388E3C</color>
+    <color name="red_500">#F44336</color>
+    <color name="white">#FFFFFF</color>
+    <string name="add_to_cart">Add to Cart</string>
+    <string name="app_name">e-FarMar</string>
+    <string name="buyer_image">Buyer Image</string>
+    <string name="call">Call</string>
+    <string name="cart">Cart</string>
+    <string name="close_drawer">Close navigation drawer</string>
+    <string name="create_post">Create Post</string>
+    <string name="decrease_quantity">Decrease Quantity</string>
+    <string name="default_web_client_id" translatable="false">830336340845-5andnm2i1jvgagbs4fr8527i5ia9qnih.apps.googleusercontent.com</string>
+    <string name="email">Email</string>
+    <string name="gcm_defaultSenderId" translatable="false">830336340845</string>
+    <string name="google_api_key" translatable="false">AIzaSyBdoqZQvQqLcwUOhCgyLi72i0yXM3VSMrQ</string>
+    <string name="google_app_id" translatable="false">1:830336340845:android:06454b2e0d2e13775a8064</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyBdoqZQvQqLcwUOhCgyLi72i0yXM3VSMrQ</string>
+    <string name="google_storage_bucket" translatable="false">e-farmar-4e7be.firebasestorage.app</string>
+    <string name="home">Home</string>
+    <string name="increase_quantity">Increase Quantity</string>
+    <string name="login">Login</string>
+    <string name="menu">Menu</string>
+    <string name="messages">Messages</string>
+    <string name="notifications">Notifications</string>
+    <string name="open_drawer">Open navigation drawer</string>
+    <string name="password">Password</string>
+    <string name="post">Post</string>
+    <string name="product_image">Product Image</string>
+    <string name="profile">Profile</string>
+    <string name="profile_image">Profile Image</string>
+    <string name="project_id" translatable="false">e-farmar-4e7be</string>
+    <string name="remove_from_cart">Remove from Cart</string>
+    <string name="skip_for_now">Skip for now</string>
+    <string name="user_image">User Image</string>
+    <string name="whatsapp">WhatsApp</string>
+    <style name="App.SearchView" parent="Widget.AppCompat.SearchView">
+        <item name="searchIcon">@drawable/ic_search</item>
+    </style>
+    <style name="Theme.EFarMar" parent="Theme.Material3.DayNight.NoActionBar">
+        
+        <item name="colorPrimary">@color/logo_green</item>
+        <item name="colorPrimaryVariant">@color/logo_green_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        
+        <item name="colorSecondary">@color/logo_green</item>
+        <item name="colorSecondaryVariant">@color/logo_green_dark</item>
+        <item name="colorOnSecondary">@color/black</item>
+
+        
+        <item name="android:statusBarColor" ns1:targetApi="l">?attr/colorPrimaryVariant</item>
+    </style>
+    <style name="Theme.EFarMar.Splash" parent="Theme.SplashScreen">
+        
+        <item name="windowSplashScreenBackground">@color/white</item>
+        
+        <item name="windowSplashScreenAnimatedIcon">@drawable/app_logo</item>
+        
+        <item name="postSplashScreenTheme">@style/Theme.EFarMar</item>
+    </style>
+</resources>

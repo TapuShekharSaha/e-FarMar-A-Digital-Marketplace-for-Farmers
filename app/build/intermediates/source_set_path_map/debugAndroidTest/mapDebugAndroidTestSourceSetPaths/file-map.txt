@@ -1,0 +1,7 @@
+com.efarmar.myapplication.test.app-annotation-experimental-1.3.0-0 C:\Users\Asus\.gradle\caches\8.13\transforms\be497a2949ca4509a71a202cd833f7e2\transformed\annotation-experimental-1.3.0\res
+com.efarmar.myapplication.test.app-core-1.5.0-1 C:\Users\Asus\.gradle\caches\8.13\transforms\e85428cb397c96bd8b4b57cab1e1855e\transformed\core-1.5.0\res
+com.efarmar.myapplication.test.app-androidTest-2 C:\Users\Asus\AndroidStudioProjects\efarmer\app\build\generated\res\resValues\androidTest\debug
+com.efarmar.myapplication.test.app-updated_navigation_xml-3 C:\Users\Asus\AndroidStudioProjects\efarmer\app\build\generated\updated_navigation_xml\debugAndroidTest
+com.efarmar.myapplication.test.app-mergeDebugAndroidTestResources-4 C:\Users\Asus\AndroidStudioProjects\efarmer\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.efarmar.myapplication.test.app-mergeDebugAndroidTestResources-5 C:\Users\Asus\AndroidStudioProjects\efarmer\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.efarmar.myapplication.test.app-debugAndroidTest-6 C:\Users\Asus\AndroidStudioProjects\efarmer\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources
